@@ -21,6 +21,13 @@
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Chat list with groups, channels and bots" title="Chat list with groups, channels and bots"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Bot menu with buttons on the phone" title="Bot menu with buttons on the phone"></a>
+</p>
+
 ## 📖 About GLX Chat Android
 
 GLX Chat for Android is the phone app for GLX Chat, your own messenger. Chat with family and friends, get messages from your smart home and control it with bot menus, all through your own server instead of a third-party provider.
